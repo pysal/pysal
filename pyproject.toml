@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0", "setuptools_scm[toml]>=6.2"]
+requires = ["setuptools>=77.0", "setuptools-scm"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools_scm]
@@ -12,13 +12,13 @@ authors = [ # in alphabetical order
     { name = "Levi Wolf", email = "levi.john.wolf@gmail.com" },
 ]
 maintainers = [{ name = "PySAL Developers" }]
-license = { text = "BSD 3-Clause" }
+license = "BSD-3-Clause"
+license-files = ["LICENSE.txt"]
 description = "Meta Package for PySAL - A library of spatial analysis functions"
 keywords = ["spatial statistics", "spatial graphs"]
 readme = "README.md"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: BSD License",
     "Operating System :: OS Independent",
     "Intended Audience :: Science/Research",
     "Topic :: Scientific/Engineering :: GIS",
